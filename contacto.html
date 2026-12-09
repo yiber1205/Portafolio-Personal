@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="portafolio.js"></script>
+    <title data-en="Contact | My Portfolio | Yiber Esteban Doncel Zapata">Contacto | Mi Portafolio | Yiber Esteban Doncel Zapata</title>
+</head>
+
+<body>
+
+    <!-- Bienvenida -->
+    <div id="intro-circle" aria-hidden="true">
+        <img src="assets/img/inicio.webp" width="900" height="900" alt="">
+    </div>
+
+    <audio id="musica-fondo" src="assets/audio/night-vibes.mp3" preload="metadata" loop></audio>
+
+    <!-- NAVEGACIÓN -->
+    <header>
+        <nav aria-label="Navegación principal" data-label-en="Main navigation">
+            <a class="marca" href="index.html" aria-label="Yiber Doncel, inicio" data-label-en="Yiber Doncel, home">
+                <span class="marca-monograma" aria-hidden="true">Y<span>.</span></span>
+                <span>Yiber Doncel</span>
+            </a>
+
+            <ul>
+                <li><a href="sobre-mi.html" data-en="About me">Sobre mí</a></li>
+                <li><a href="habilidades.html" data-en="Skills">Habilidades</a></li>
+                <li><a href="proyectos.html" data-en="Projects">Proyectos</a></li>
+                <li><a href="contacto.html" aria-current="page" data-en="Contact">Contacto</a></li>
+            </ul>
+
+            <div class="nav-controles">
+                <button class="musica-control" type="button" aria-controls="musica-fondo" hidden>
+                    <span class="musica-icono" aria-hidden="true"></span>
+                    <span class="solo-lector" data-musica="reproducir" data-en="Play music">Reproducir música</span>
+                    <span class="solo-lector" data-musica="pausar" data-en="Pause music" hidden>Pausar música</span>
+                </button>
+                <details class="musica-volumen" hidden>
+                    <summary class="musica-control" aria-label="Ajustar volumen" data-label-en="Adjust volume">Vol.</summary>
+                    <div class="volumen-panel">
+                        <label for="nivel-musica" data-en="Volume">Volumen</label>
+                        <output for="nivel-musica">28%</output>
+                        <input id="nivel-musica" type="range" min="0" max="100" value="28">
+                    </div>
+                </details>
+                <div class="selector-idioma" role="group" aria-label="Idioma" data-label-en="Language" hidden>
+                    <button type="button" lang="es" data-idioma="es" aria-label="Español" aria-pressed="true">ES</button>
+                    <button type="button" lang="en" data-idioma="en" aria-label="English" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <section id="contacto" class="pagina-secundaria">
+            <a href="index.html" class="btn-volver" data-en="← Back to home">← Volver al inicio</a>
+
+            <div class="panel-contacto">
+                <div class="contacto-intro">
+                    <h1 data-en="Let&#x27;s talk">Hablemos</h1>
+                    <p data-en="Have a project in mind? I&#x27;d love to hear about it.">
+                        ¿Tienes algún proyecto en mente?
+                        Me gustaría conocer tu propuesta.
+                    </p>
+                    <div class="contacto-redes">
+                        <a href="https://github.com/yiber1205" target="_blank" rel="noopener">
+                            GitHub <span aria-hidden="true">&#8599;</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/yiber-doncel-202165416/" target="_blank" rel="noopener">
+                            LinkedIn <span aria-hidden="true">&#8599;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form id="formulario-contacto" class="formulario-contacto" action="https://formspree.io/f/xpprqdry" method="post">
+                    <div class="contacto-campo">
+                        <label for="nombre" data-en="Name">Nombre</label>
+                        <input type="text" id="nombre" name="name" autocomplete="name"
+                            placeholder="Tu nombre" data-placeholder-en="Your name" required>
+                    </div>
+
+                    <div class="contacto-campo">
+                        <label for="correo" data-en="Email address">Correo electrónico</label>
+                        <input type="email" id="correo" name="email" autocomplete="email"
+                            placeholder="tu@correo.com" data-placeholder-en="you@example.com" required>
+                    </div>
+
+                    <div class="contacto-campo contacto-campo-completo">
+                        <label for="asunto" data-en="Subject">Asunto</label>
+                        <input type="text" id="asunto" name="subject"
+                            placeholder="Motivo del mensaje" data-placeholder-en="What is your message about?" required>
+                    </div>
+
+                    <div class="contacto-campo contacto-campo-completo">
+                        <label for="mensaje" data-en="Message">Mensaje</label>
+                        <textarea id="mensaje" name="message" rows="5"
+                            placeholder="Cuéntame sobre tu proyecto..." data-placeholder-en="Tell me about your project..." required></textarea>
+                    </div>
+
+                    <div class="contacto-campo-completo contacto-envio">
+                        <button type="submit" data-en="Send message">Enviar mensaje</button>
+                        <p class="contacto-estado" role="status">
+                            <span data-estado="enviando" data-en="Sending your message…" hidden>Enviando tu mensaje…</span>
+                            <span data-estado="enviado" data-en="Your message was sent. Thanks for reaching out!" hidden>Tu mensaje se envió. ¡Gracias por escribirme!</span>
+                            <span data-estado="error" data-en="Your message could not be sent. Please try again." hidden>No se pudo enviar tu mensaje. Inténtalo de nuevo.</span>
+                        </p>
+                    </div>
+                </form>
+
+                <div class="imagen-secundaria contacto-imagen">
+                    <img src="assets/img/contacto.webp" width="900" height="900" alt="" decoding="async">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <a class="marca pie-marca" href="index.html" aria-label="Yiber Doncel, inicio" data-label-en="Yiber Doncel, home">
+                <span class="marca-monograma" aria-hidden="true">Y<span>.</span></span>
+                <span>Yiber Doncel</span>
+            </a>
+            <p data-en="© 2026 Yiber Esteban Doncel Zapata. All rights reserved.">© 2026 Yiber Esteban Doncel Zapata. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

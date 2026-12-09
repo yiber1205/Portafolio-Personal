@@ -1,36 +1,110 @@
 <!DOCTYPE html>
-<html>
-    <link rel="stylesheet" href="estilo/style.css">
-    <head>
-        <title class="nombre">Yiber Esteban Doncel Zapata</title>
-        </head>
-        <body>
-            <h1 class="nombre">Yiber Esteban Doncel Zapata</h1>
-            <p class="descripcion">Mi nombre es Yiber, soy un aprendiz del sena del tecnologo de <strong>Analisis y Desarrollo de Software</strong>(ADSO).
-            <br class="metas" ><strong>Mis metas como aprendiz son:</strong></p><!--BR ES PARA SEPARAR EL RENGLON PARA BAJAR-->
-            <ol class="lista">
-                <li >Aprender a programar en diferentes lenguajes de <strong>programación</strong>.</li><!--OL ES PARA HACER UNA LISTA, LI PARA ENUMERAR-->
-                <li >Aprender a trabajar en <strong>equipo</strong>.</li>
-                <li >Graduarme como <strong>tecnologo</strong> en Analisis y Desarrollo de Software.
-                    <li >Ganar <strong>experiencia laboral</strong>.</li>
-                    <li >Contribuir al desarrollo de <strong>proyectos innovadores</strong>.</li>
-            </ol>
-            <h1 class="git">En esta pagina de github encontraras mis proyectos.</h1><!--H1 ES PARA EL TITULO PRINCIPAL-->
-            <a class="gitlink" href="https://github.com/yiber1205" target="_blank" style="font-size: 32px;"><!--a se usa para crear un enlace-->
-                <strong>Visita mi perfil de Github</strong>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="portafolio.js"></script>
+    <title data-en="My Portfolio | Yiber Esteban Doncel Zapata">Mi Portafolio | Yiber Esteban Doncel Zapata</title>
+</head>
+
+<body>
+
+    <!-- Bienvenida -->
+    <div id="intro-circle" aria-hidden="true">
+        <img src="assets/img/inicio.webp" width="900" height="900" alt="">
+    </div>
+
+    <audio id="musica-fondo" src="assets/audio/night-vibes.mp3" preload="metadata" loop></audio>
+
+    <!-- NAVEGACIÓN -->
+    <header>
+        <nav aria-label="Navegación principal" data-label-en="Main navigation">
+            <a class="marca" href="index.html" aria-current="page" aria-label="Yiber Doncel, inicio" data-label-en="Yiber Doncel, home">
+                <span class="marca-monograma" aria-hidden="true">Y<span>.</span></span>
+                <span>Yiber Doncel</span>
             </a>
-            <br>
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8V4CM2y3MgQHR5tWvz4_33ZAD5b6Wrq6zk6FvuixnQV1ABzAjqBByAHBc&s=10" alt="Analisis y desarrolo de software" width="600" height="300">
- <br>
- <h2 class="titulolist2">Habilidades de operador</h2>
- <ul class="lista2">
-    <li><em>JavaScript</em></li>
-        <li><em>Python</em></li>
-        <li><em>HTML</em></li>
-        <li><em>CSS</em></li>
-        <li><em>C++</em></LI>
-    </li>
- </ul>
-        </body>
+
+            <ul>
+                <li><a href="sobre-mi.html" data-en="About me">Sobre mí</a></li>
+                <li><a href="habilidades.html" data-en="Skills">Habilidades</a></li>
+                <li><a href="proyectos.html" data-en="Projects">Proyectos</a></li>
+                <li><a href="contacto.html" data-en="Contact">Contacto</a></li>
+            </ul>
+
+            <div class="nav-controles">
+                <button class="musica-control" type="button" aria-controls="musica-fondo" hidden>
+                    <span class="musica-icono" aria-hidden="true"></span>
+                    <span class="solo-lector" data-musica="reproducir" data-en="Play music">Reproducir música</span>
+                    <span class="solo-lector" data-musica="pausar" data-en="Pause music" hidden>Pausar música</span>
+                </button>
+                <details class="musica-volumen" hidden>
+                    <summary class="musica-control" aria-label="Ajustar volumen" data-label-en="Adjust volume">Vol.</summary>
+                    <div class="volumen-panel">
+                        <label for="nivel-musica" data-en="Volume">Volumen</label>
+                        <output for="nivel-musica">28%</output>
+                        <input id="nivel-musica" type="range" min="0" max="100" value="28">
+                    </div>
+                </details>
+                <div class="selector-idioma" role="group" aria-label="Idioma" data-label-en="Language" hidden>
+                    <button type="button" lang="es" data-idioma="es" aria-label="Español" aria-pressed="true">ES</button>
+                    <button type="button" lang="en" data-idioma="en" aria-label="English" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <section id="inicio">
+            <div class="inicio-texto">
+                <p data-en="WELCOME TO MY PORTFOLIO">BIENVENIDO A MI PORTAFOLIO</p>
+
+                <h1><span data-en="Hi, I&#x27;m">Hola, soy</span> <span class="inicio-nombre">Yiber.</span></h1>
+
+                <h2 data-en="Software analyst and developer in training.">Analista y desarrollador de software en formación.</h2>
+
+                <p data-en="I&#x27;m passionate about technology, design, and creating digital experiences.">
+                    Me apasiona la tecnología, el diseño
+                    y la creación de experiencias digitales.
+                </p>
+
+                <div class="inicio-acciones">
+                    <a class="inicio-proyectos" href="proyectos.html" data-en="View my projects">Ver mis proyectos</a>
+                    <a class="inicio-github" href="https://github.com/yiber1205" target="_blank" rel="noopener"
+                        aria-label="Mi perfil de GitHub" data-label-en="My GitHub profile">
+                        GitHub <span aria-hidden="true">&#8599;</span>
+                    </a>
+                </div>
+            </div>
+            <div class="inicio-imagen">
+                <img class="inicio-esfera" src="assets/img/inicio.webp" width="900" height="900" alt="">
+                <figure class="inicio-escucha">
+                    <img src="assets/img/night-vibes.jpg" width="640" height="640"
+                        alt="Perro con audífonos junto a una taza de café"
+                        data-alt-en="Dog with headphones next to a cup of coffee">
+                    <figcaption>
+                        <span class="escucha-titulo">Playlist Night Vibes</span>
+                        <span class="escucha-artista">Titan111wp</span>
+                    </figcaption>
+                    <span class="escucha-onda" aria-hidden="true"><i></i><i></i><i></i></span>
+                </figure>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <a class="marca pie-marca" href="index.html" aria-label="Yiber Doncel, inicio" data-label-en="Yiber Doncel, home">
+                <span class="marca-monograma" aria-hidden="true">Y<span>.</span></span>
+                <span>Yiber Doncel</span>
+            </a>
+            <p data-en="© 2026 Yiber Esteban Doncel Zapata. All rights reserved.">© 2026 Yiber Esteban Doncel Zapata. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
-        

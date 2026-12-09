@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="portafolio.js"></script>
+    <title data-en="About me | My Portfolio | Yiber Esteban Doncel Zapata">Sobre mí | Mi Portafolio | Yiber Esteban Doncel Zapata</title>
+</head>
+
+<body>
+
+    <!-- Bienvenida -->
+    <div id="intro-circle" aria-hidden="true">
+        <img src="assets/img/inicio.webp" width="900" height="900" alt="">
+    </div>
+
+    <audio id="musica-fondo" src="assets/audio/night-vibes.mp3" preload="metadata" loop></audio>
+
+    <!-- NAVEGACIÓN -->
+    <header>
+        <nav aria-label="Navegación principal" data-label-en="Main navigation">
+            <a class="marca" href="index.html" aria-label="Yiber Doncel, inicio" data-label-en="Yiber Doncel, home">
+                <span class="marca-monograma" aria-hidden="true">Y<span>.</span></span>
+                <span>Yiber Doncel</span>
+            </a>
+
+            <ul>
+                <li><a href="sobre-mi.html" aria-current="page" data-en="About me">Sobre mí</a></li>
+                <li><a href="habilidades.html" data-en="Skills">Habilidades</a></li>
+                <li><a href="proyectos.html" data-en="Projects">Proyectos</a></li>
+                <li><a href="contacto.html" data-en="Contact">Contacto</a></li>
+            </ul>
+
+            <div class="nav-controles">
+                <button class="musica-control" type="button" aria-controls="musica-fondo" hidden>
+                    <span class="musica-icono" aria-hidden="true"></span>
+                    <span class="solo-lector" data-musica="reproducir" data-en="Play music">Reproducir música</span>
+                    <span class="solo-lector" data-musica="pausar" data-en="Pause music" hidden>Pausar música</span>
+                </button>
+                <details class="musica-volumen" hidden>
+                    <summary class="musica-control" aria-label="Ajustar volumen" data-label-en="Adjust volume">Vol.</summary>
+                    <div class="volumen-panel">
+                        <label for="nivel-musica" data-en="Volume">Volumen</label>
+                        <output for="nivel-musica">28%</output>
+                        <input id="nivel-musica" type="range" min="0" max="100" value="28">
+                    </div>
+                </details>
+                <div class="selector-idioma" role="group" aria-label="Idioma" data-label-en="Language" hidden>
+                    <button type="button" lang="es" data-idioma="es" aria-label="Español" aria-pressed="true">ES</button>
+                    <button type="button" lang="en" data-idioma="en" aria-label="English" aria-pressed="false">EN</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <section id="sobre-mi" class="pagina-secundaria">
+            <a href="index.html" class="btn-volver" data-en="← Back to home">← Volver al inicio</a>
+
+            <p class="subtitulo" data-en="GET TO KNOW ME">CONÓCEME</p>
+            <h1 data-en="About me">Sobre mí</h1>
+
+            <div class="contenido-secundario">
+                <div class="tarjetas">
+                    <article class="tarjeta">
+                        <h2 data-en="Who am I?">¿Quién soy?</h2>
+                        <p data-en="I&#x27;m a Software Analysis and Development student with a passion for technology and programming.">Soy estudiante de Análisis y Desarrollo de
+                            Software, apasionado por la tecnología
+                            y la programación.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h2 data-en="My interests">Mis intereses</h2>
+                        <p data-en="I&#x27;m interested in web development, design, and creating digital experiences.">Me interesa el desarrollo web, el diseño
+                            y la creación de experiencias digitales.</p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <h2 data-en="My goal">Mi objetivo</h2>
+                        <p data-en="To grow as a developer and build technology solutions.">Crecer profesionalmente como desarrollador
+                            y crear soluciones tecnológicas.</p>
+                    </article>
+                </div>
+
+                <div class="imagen-secundaria">
+                    <img src="assets/img/sobre-mi.webp" width="900" height="900" alt="" decoding="async">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <a class="marca pie-marca" href="index.html" aria-label="Yiber Doncel, inicio" data-label-en="Yiber Doncel, home">
+                <span class="marca-monograma" aria-hidden="true">Y<span>.</span></span>
+                <span>Yiber Doncel</span>
+            </a>
+            <p data-en="© 2026 Yiber Esteban Doncel Zapata. All rights reserved.">© 2026 Yiber Esteban Doncel Zapata. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
