@@ -12,7 +12,7 @@ Portafolio profesional de Yiber Esteban Doncel Zapata, estudiante de Análisis y
 
 ## Sitio web
 
-[Ver portafolio](https://yiber1205.github.io/Pagina-perfil-personal/)
+[Ver portafolio](https://yiber1205.github.io/Portafolio-Personal/)
 
 ## Uso local
 
